@@ -1,0 +1,258 @@
+/* ===== Counter — Enriched Light Theme ===== */
+
+.counter-card {
+  text-align: center;
+}
+
+/* Header row */
+.counter-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.counter-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #a1a1aa;
+  margin-bottom: 3px;
+}
+
+.counter-desc {
+  font-size: 0.82rem;
+  color: #71717a;
+  font-weight: 400;
+}
+
+/* Status badge */
+.counter-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  letter-spacing: 0.3px;
+}
+
+.badge-zero {
+  background: #f4f4f5;
+  color: #71717a;
+  border: 1px solid #e4e4e7;
+}
+
+.badge-pos {
+  background: #f0fdf4;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+.badge-neg {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+/* Big number */
+.counter-display {
+  font-size: 6.5rem;
+  font-weight: 900;
+  color: #09090b;
+  line-height: 1;
+  margin-bottom: 20px;
+  letter-spacing: -4px;
+  transition: color 0.25s ease;
+}
+
+.counter-display.positive {
+  color: #15803d;
+}
+
+.counter-display.negative {
+  color: #b91c1c;
+}
+
+/* Step selector */
+.step-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.step-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #a1a1aa;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-right: 4px;
+}
+
+.step-btn {
+  padding: 6px 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid #e4e4e7;
+  background: #ffffff;
+  color: #52525b;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s ease;
+}
+
+.step-btn:hover {
+  background: #f4f4f5;
+  border-color: #d4d4d8;
+}
+
+.step-btn.step-active {
+  background: #18181b;
+  color: #ffffff;
+  border-color: #18181b;
+}
+
+/* Buttons */
+.counter-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+  border: none;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-increment {
+  background: #18181b;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.btn-increment:hover {
+  background: #27272a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+}
+
+.btn-decrement {
+  background: #ffffff;
+  color: #3f3f46;
+  border: 1px solid #e4e4e7;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.btn-decrement:hover {
+  background: #f4f4f5;
+  border-color: #d4d4d8;
+}
+
+.btn-reset {
+  background: transparent;
+  color: #a1a1aa;
+  border: 1px solid #e4e4e7;
+}
+
+.btn-reset:hover {
+  background: #f4f4f5;
+  color: #71717a;
+  border-color: #d4d4d8;
+}
+
+/* Stats row */
+.counter-stats {
+  display: flex;
+  align-items: center;
+  background: #fafafa;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  padding: 16px 20px;
+  gap: 0;
+}
+
+.stat-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-value {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #09090b;
+  letter-spacing: -0.5px;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #a1a1aa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 36px;
+  background: #e4e4e7;
+  flex-shrink: 0;
+}
+
+/* History tags */
+.history-item {
+  gap: 6px;
+}
+
+.history-tags {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.history-empty {
+  font-size: 0.85rem;
+  color: #d4d4d8;
+}
+
+.history-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.tag-pos {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.tag-neg {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.tag-reset {
+  background: #f4f4f5;
+  color: #71717a;
+}

@@ -1,0 +1,247 @@
+/* ===== Form — Enriched Light Theme ===== */
+
+/* Header */
+.form-header {
+    margin-bottom: 20px;
+}
+
+.form-tag {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #a1a1aa;
+    margin-bottom: 8px;
+}
+
+.form-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #09090b;
+    letter-spacing: -0.4px;
+    margin-bottom: 5px;
+}
+
+.form-subtitle {
+    font-size: 0.875rem;
+    color: #71717a;
+    line-height: 1.5;
+}
+
+/* Feature chips */
+.feature-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.feature-chip {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: #f4f4f5;
+    border: 1px solid #e4e4e7;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #52525b;
+    white-space: nowrap;
+}
+
+/* Divider */
+.form-divider {
+    height: 1px;
+    background: #f4f4f5;
+    margin-bottom: 24px;
+}
+
+/* Form groups */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 18px;
+}
+
+.label-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form-group label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #52525b;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.char-count {
+    font-size: 0.72rem;
+    color: #a1a1aa;
+    font-weight: 500;
+}
+
+/* Input wrapper */
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 14px;
+    width: 16px;
+    height: 16px;
+    color: #d4d4d8;
+    pointer-events: none;
+    transition: all 0.2s ease;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 13px 16px 13px 42px;
+    font-size: 0.9rem;
+    background: #fafafa;
+    border: 1px solid #e4e4e7;
+    border-radius: 12px;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+    color: #18181b;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    transition: all 0.2s ease;
+}
+
+.input-wrapper input::placeholder {
+    color: #a1a1aa;
+}
+
+.input-wrapper input:focus {
+    border-color: #a1a1aa;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.06);
+}
+
+.input-wrapper:focus-within .input-icon {
+    color: #71717a;
+}
+
+/* Error */
+.form-group.has-error .input-wrapper input {
+    border-color: #f87171;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.form-group.has-error .input-icon {
+    color: #f87171;
+}
+
+.error-msg {
+    font-size: 0.78rem;
+    color: #ef4444;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.error-dot {
+    font-size: 0.4rem;
+    margin-top: 1px;
+}
+
+/* Submit */
+.btn-submit {
+    width: 100%;
+    padding: 14px 20px;
+    margin-top: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    background: #18181b;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-icon {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.2s ease;
+}
+
+.btn-submit:hover {
+    background: #27272a;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+}
+
+.btn-submit:hover .btn-icon {
+    transform: translateX(3px);
+}
+
+.btn-submit:active {
+    transform: scale(0.98);
+}
+
+/* Privacy note */
+.privacy-note {
+    font-size: 0.75rem;
+    color: #a1a1aa;
+    text-align: center;
+    margin-top: 14px;
+    line-height: 1.5;
+}
+
+/* Success banner */
+.submission-result {
+    margin-top: 20px;
+    padding: 16px 18px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.check-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #16a34a;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 900;
+    flex-shrink: 0;
+}
+
+.result-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.result-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #15803d;
+}
+
+.result-sub {
+    font-size: 0.78rem;
+    color: #71717a;
+}
